@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 11
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên:** Nguyễn Đăng Minh Nhật
+- **Lớp:** CNTT1
+- **Link repository:**https://github.com/minhnhat15102007yt-cmyk/CNTT1_GDWeb_H01
 - **Hệ điều hành (Windows/macOS):**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
